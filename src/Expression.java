@@ -1,3 +1,3 @@
 public interface Expression {
-    int interpret();
+    int interpret(Context context);
 }

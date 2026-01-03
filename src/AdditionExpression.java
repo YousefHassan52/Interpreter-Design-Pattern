@@ -7,8 +7,8 @@ public class AdditionExpression implements Expression {
         this.right = right;
     }
     @Override
-    public int interpret() {
-        return this.left.interpret() + this.right.interpret();
+    public int interpret(Context context) {
+        return this.left.interpret(context) + this.right.interpret(context);
     }
 
 }

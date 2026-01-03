@@ -4,7 +4,7 @@ public class NumericExpression implements Expression {
         this.number = number;
     }
     @Override
-    public int interpret() {
+    public int interpret(Context context) {
         return this.number;
     }
 }

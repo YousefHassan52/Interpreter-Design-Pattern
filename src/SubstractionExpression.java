@@ -9,8 +9,8 @@ public class SubstractionExpression implements Expression {
     }
 
     @Override
-    public int interpret() {
-        return this.left.interpret() - this.right.interpret();
+    public int interpret(Context context) {
+        return this.left.interpret(context) - this.right.interpret(context);
     }
 
 }
